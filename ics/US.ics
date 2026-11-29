@@ -1433,6 +1433,14 @@ UID:65d715f5-b083-44da-a84f-1609380e9a14
 URL:https://www.fxstreet.com/economic-calendar/event/a4ee30f4-d722-45e1-90da-ac20acf9b6c3
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270226T143000Z
+DTSTART:20270226T133000Z
+SUMMARY:🇺🇸👷💼-🟡-Personal Income (MoM)
+UID:51e36c89-d23e-424d-b062-719eddb202e6
+URL:https://www.fxstreet.com/economic-calendar/event/4e5451a7-1e3b-4f83-8196-6ddba0ac6580
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
 DTEND:20260716T133000Z
 DTSTART:20260716T123000Z
@@ -2144,6 +2152,14 @@ UID:245eb830-dd32-46d2-8dcb-249f2753463d
 URL:https://www.fxstreet.com/economic-calendar/event/a4ee30f4-d722-45e1-90da-ac20acf9b6c3
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270226T143000Z
+DTSTART:20270226T133000Z
+SUMMARY:🇺🇸🏭📈-🟡-Durable Goods Orders ex Transportation
+UID:f0e64a31-e161-4763-b787-0a800d21b89b
+URL:https://www.fxstreet.com/economic-calendar/event/c3e32c5d-7b1d-4b52-8a13-2fbc9c7711a8
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
 DTEND:20260327T160000Z
 DTSTART:20260327T150000Z
@@ -2365,6 +2381,14 @@ DTSTART:20260806T123000Z
 SUMMARY:🇺🇸👷💼-🟡-Unit Labor Costs
 UID:07a226ef-d179-4a97-a9b0-edef2a674604
 URL:https://www.fxstreet.com/economic-calendar/event/3a2664c0-d491-482c-b446-e62eded13d9f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270226T160000Z
+DTSTART:20270226T150000Z
+SUMMARY:🇺🇸🛍️💳-🟡-Michigan Consumer Expectations Index
+UID:0ea9a8ff-5463-4428-9700-8c5c90bb9909
+URL:https://www.fxstreet.com/economic-calendar/event/555f4f73-4d16-4817-b068-7a2f70e3fbc8
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260827
@@ -2886,6 +2910,14 @@ UID:024b49b2-f06d-449a-8411-b6f26c8cdffc
 URL:https://www.fxstreet.com/economic-calendar/event/83887e19-1352-453f-96e9-7406bc598f40
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270226T160000Z
+DTSTART:20270226T150000Z
+SUMMARY:🇺🇸💵🚀-🟡-UoM 1-year Consumer Inflation Expectations
+UID:c2ea4435-934d-4d2a-bedf-7ab818b802ae
+URL:https://www.fxstreet.com/economic-calendar/event/194c5bef-886a-48a1-aa8e-5ff4067c27ac
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
 DTEND:20261211T143000Z
 DTSTART:20261211T133000Z
@@ -3331,6 +3363,14 @@ DTSTART:20260401T140000Z
 SUMMARY:🇺🇸👷💼-🟡-ISM Manufacturing Employment Index
 UID:a86fe3fd-b295-4fa1-88fc-ec3d80cf31ba
 URL:https://www.fxstreet.com/economic-calendar/event/0ba3bb41-ebb9-4a54-89f3-36346484dcfb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270226T143000Z
+DTSTART:20270226T133000Z
+SUMMARY:🇺🇸💵🚀-🔴-Core Personal Consumption Expenditures - Price Index (MoM)
+UID:bed19152-ca59-4a09-8097-21fa90e582c7
+URL:https://www.fxstreet.com/economic-calendar/event/5d9ff5c8-1e0e-44b8-8d06-4ac39d217bf3
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks\n票委-5.3
@@ -4427,6 +4467,14 @@ UID:54fe26f0-1ad6-4497-9555-1ed65d178e0b
 URL:https://www.fxstreet.com/economic-calendar/event/a4ee30f4-d722-45e1-90da-ac20acf9b6c3
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270226T143000Z
+DTSTART:20270226T133000Z
+SUMMARY:🇺🇸🏭📈-🟡-Durable Goods Orders ex Defense
+UID:ac62879e-29bc-4139-91f8-2d656aa7ede8
+URL:https://www.fxstreet.com/economic-calendar/event/0d872a32-e842-4d0c-8cac-61da3e5c2366
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks\n票委-5.9
 DTEND:20260922T150500Z
 DTSTART:20260922T140500Z
@@ -4705,6 +4753,14 @@ UID:35dc0420-f8cc-44a7-9084-490c49885ca5
 URL:https://www.fxstreet.com/economic-calendar/event/375f089e-b51b-4c95-9217-188bb36803f3
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270226T143000Z
+DTSTART:20270226T133000Z
+SUMMARY:🇺🇸🛍️💳-🟡-Personal Spending
+UID:103c3077-e14f-41fc-bb4b-642ca2253a76
+URL:https://www.fxstreet.com/economic-calendar/event/f99b9c79-a12b-4edf-ad90-e7ddb7d47db3
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20260223T160000Z
 DTSTART:20260223T150000Z
@@ -4831,6 +4887,14 @@ DTSTART:20260626T140000Z
 SUMMARY:🇺🇸🛍️💳-🟡-Michigan Consumer Expectations Index
 UID:deebd982-868a-4ad3-8521-bf2da37d13f8
 URL:https://www.fxstreet.com/economic-calendar/event/555f4f73-4d16-4817-b068-7a2f70e3fbc8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270226T143000Z
+DTSTART:20270226T133000Z
+SUMMARY:🇺🇸💵🚀-🟡-Personal Consumption Expenditures - Price Index (YoY)
+UID:9a4b7780-6cab-4681-b556-749930d207c9
+URL:https://www.fxstreet.com/economic-calendar/event/f3ea3723-c2de-4332-b7a5-1ba539bea3f4
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
@@ -5031,6 +5095,14 @@ DTSTART:20270122T150000Z
 SUMMARY:🇺🇸🛍️💳-🟡-Michigan Consumer Sentiment Index
 UID:69453115-7ccc-4d5e-bc61-2acfc620b950
 URL:https://www.fxstreet.com/economic-calendar/event/608ffc81-99e8-4b1c-b673-633100761034
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270226T154500Z
+DTSTART:20270226T144500Z
+SUMMARY:🇺🇸🏭📈-🟡-Chicago PMI
+UID:a51da214-58de-47f4-9e61-1e0131c786f3
+URL:https://www.fxstreet.com/economic-calendar/event/b8e4183b-5db5-4994-878a-584f6130bb41
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
@@ -6480,6 +6552,14 @@ URL:https://www.fxstreet.com/economic-calendar/event/b8e4183b-5db5-4994-878a-584
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
+DTEND:20270226T143000Z
+DTSTART:20270226T133000Z
+SUMMARY:🇺🇸🏭📈-🟡-Nondefense Capital Goods Orders ex Aircraft
+UID:554b360a-2db0-4ddb-abfa-70b7e7b3595e
+URL:https://www.fxstreet.com/economic-calendar/event/6a8b27d4-ae42-4d33-afeb-c75ff118fc83
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
 DTEND:20261125T143000Z
 DTSTART:20261125T133000Z
 SUMMARY:🇺🇸🏭📈-🟡-Durable Goods Orders ex Defense
@@ -7218,6 +7298,14 @@ DTSTART:20260625T123000Z
 SUMMARY:🇺🇸💵🚀-🔴-Core Personal Consumption Expenditures - Price Index (MoM)
 UID:def429c0-0351-4fb8-8c63-6038c68e8e2c
 URL:https://www.fxstreet.com/economic-calendar/event/5d9ff5c8-1e0e-44b8-8d06-4ac39d217bf3
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270226T143000Z
+DTSTART:20270226T133000Z
+SUMMARY:🇺🇸💵🚀-🟡-Personal Consumption Expenditures - Price Index (MoM)
+UID:1bb40a90-d90b-4f63-b66f-819c2004c7fe
+URL:https://www.fxstreet.com/economic-calendar/event/7da4ac8a-2918-4b66-a532-a6db0b6ce4fe
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
@@ -8512,6 +8600,14 @@ UID:3bd5d599-0065-480f-bd56-74f04334a315
 URL:https://www.fxstreet.com/economic-calendar/event/27f14eda-e042-4f9c-8e96-1a94022eba00
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270226T160000Z
+DTSTART:20270226T150000Z
+SUMMARY:🇺🇸🛍️💳-🟡-Michigan Consumer Sentiment Index
+UID:f1d69c3a-0444-41b4-8fc4-30580971d821
+URL:https://www.fxstreet.com/economic-calendar/event/608ffc81-99e8-4b1c-b673-633100761034
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Housing Market
 DTEND:20260421T150000Z
 DTSTART:20260421T140000Z
@@ -9511,6 +9607,14 @@ UID:ec8b606a-a77d-4bd6-964d-b972e96b89f9
 URL:https://www.fxstreet.com/economic-calendar/event/c3e32c5d-7b1d-4b52-8a13-2fbc9c7711a8
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270226T143000Z
+DTSTART:20270226T133000Z
+SUMMARY:🇺🇸🏭📈-🟡-Durable Goods Orders
+UID:dbac8418-0aa2-4c13-8ff3-d1470c5cfdb6
+URL:https://www.fxstreet.com/economic-calendar/event/f1507617-7378-4df3-88f1-c35ae395018a
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
 DTEND:20270205T143000Z
 DTSTART:20270205T133000Z
@@ -9844,6 +9948,14 @@ DTSTART:20261106T093000Z
 SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Williams speech
 UID:1a431136-2b83-4f9a-9e90-c4ac4c415184
 URL:https://www.fxstreet.com/economic-calendar/event/94b5a38c-5bf5-4f48-b286-1773b8dbeac5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270226T160000Z
+DTSTART:20270226T150000Z
+SUMMARY:🇺🇸💵🚀-🟡-UoM 5-year Consumer Inflation Expectation
+UID:474058f5-0d7d-43e7-8fe1-052b8d2c9407
+URL:https://www.fxstreet.com/economic-calendar/event/375f089e-b51b-4c95-9217-188bb36803f3
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
@@ -11123,6 +11235,14 @@ DTSTART:20260313T140000Z
 SUMMARY:🇺🇸🛍️💳-🟡-Michigan Consumer Expectations Index
 UID:f97fc65c-fd80-4e87-9245-257bc06ae590
 URL:https://www.fxstreet.com/economic-calendar/event/555f4f73-4d16-4817-b068-7a2f70e3fbc8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270226T143000Z
+DTSTART:20270226T133000Z
+SUMMARY:🇺🇸💵🚀-🔴-Core Personal Consumption Expenditures - Price Index (YoY)
+UID:efa5a8e8-1ad0-458e-9fd7-46278db6c8d0
+URL:https://www.fxstreet.com/economic-calendar/event/fd5a3b53-db1c-4ec4-8393-ff91ca73a272
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
