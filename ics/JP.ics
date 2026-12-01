@@ -431,6 +431,14 @@ UID:94c890f5-977a-4eeb-ae01-92b949c08089
 URL:https://www.fxstreet.com/economic-calendar/event/34a70f0a-084b-41da-bbaf-a98d6def9ba7
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270301T005000Z
+DTSTART:20270228T235000Z
+SUMMARY:🇯🇵🛍️💳-🟡-Retail Trade s.a (MoM)
+UID:0bd388be-f28e-414d-a227-b914f771cf9a
+URL:https://www.fxstreet.com/economic-calendar/event/739f8d1c-2b56-423b-80dc-163e6836d3e9
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20260216T005000Z
 DTSTART:20260215T235000Z
@@ -821,6 +829,14 @@ URL:https://www.fxstreet.com/economic-calendar/event/8f9f3b4b-f962-43cc-b1a5-04c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Capital Flows
+DTEND:20261216T005000Z
+DTSTART:20261215T235000Z
+SUMMARY:🇯🇵💸🌊-🟡-Merchandise Trade Balance Total
+UID:73f2031e-cabf-43f2-ac79-5ede1db0f08b
+URL:https://www.fxstreet.com/economic-calendar/event/1870b718-adc1-4067-b324-740b8e3e64b8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Capital Flows
 DTEND:20261217T005000Z
 DTSTART:20261216T235000Z
 SUMMARY:🇯🇵💸🌊-🟡-Merchandise Trade Balance Total
@@ -1060,6 +1076,14 @@ UID:28c07540-929a-4ccb-998f-fd7f6fac4bd8
 URL:https://www.fxstreet.com/economic-calendar/event/748763af-c275-488a-830b-e2698b6f6771
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270301T005000Z
+DTSTART:20270228T235000Z
+SUMMARY:🇯🇵🛍️💳-🟡-Large Retailer Sales
+UID:484e878c-5682-4572-8cc4-61ae5cd2cbd1
+URL:https://www.fxstreet.com/economic-calendar/event/06941439-9d52-4c0d-8d16-d64c86f98c8c
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
 DTEND:20261127T003000Z
 DTSTART:20261126T233000Z
@@ -1284,6 +1308,14 @@ URL:https://www.fxstreet.com/economic-calendar/event/06941439-9d52-4c0d-8d16-d64
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Capital Flows
+DTEND:20261216T005000Z
+DTSTART:20261215T235000Z
+SUMMARY:🇯🇵💸🌊-🟡-Adjusted Merchandise Trade Balance
+UID:5509bfd1-a6bc-4d41-9827-1aa4965ea1e2
+URL:https://www.fxstreet.com/economic-calendar/event/8f9f3b4b-f962-43cc-b1a5-04c652aaa3aa
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Capital Flows
 DTEND:20261217T005000Z
 DTSTART:20261216T235000Z
 SUMMARY:🇯🇵💸🌊-🟡-Adjusted Merchandise Trade Balance
@@ -1337,6 +1369,14 @@ DTSTART:20261029T235000Z
 SUMMARY:🇯🇵🛍️💳-🟡-Large Retailer Sales
 UID:4a46d35b-0700-40e6-8971-97c10e8e8cc4
 URL:https://www.fxstreet.com/economic-calendar/event/06941439-9d52-4c0d-8d16-d64c86f98c8c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270301T005000Z
+DTSTART:20270228T235000Z
+SUMMARY:🇯🇵🛍️💳-🟡-Retail Trade (YoY)
+UID:3621808d-2a80-4834-8b0d-09d25a691963
+URL:https://www.fxstreet.com/economic-calendar/event/fe4ccb8d-9b5f-4e5f-9ba2-431284ba8078
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
@@ -1536,6 +1576,14 @@ DTSTART:20261022T233000Z
 SUMMARY:🇯🇵💵🚀-🟡-National CPI ex Food\, Energy (YoY)
 UID:26292b13-51ab-49ed-9458-e515157f59ef
 URL:https://www.fxstreet.com/economic-calendar/event/69611ede-bbf4-4c0b-899a-10272b525725
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Capital Flows
+DTEND:20261216T005000Z
+DTSTART:20261215T235000Z
+SUMMARY:🇯🇵💸🌊-🟡-Imports (YoY)
+UID:ed5aab82-107a-4a1b-8280-0bc5e075c22b
+URL:https://www.fxstreet.com/economic-calendar/event/6061b3a4-e0fd-424d-b38f-9e20de47eaad
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Capital Flows
@@ -2523,8 +2571,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/7f15ca74-c327-4eb6-b76f-d07
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Capital Flows
-DTEND:20261217T005000Z
-DTSTART:20261216T235000Z
+DTEND:20261216T005000Z
+DTSTART:20261215T235000Z
 SUMMARY:🇯🇵💸🌊-🟡-Exports (YoY)
 UID:7801e041-e0ca-458d-9d31-7315f700241f
 URL:https://www.fxstreet.com/economic-calendar/event/4cba97ab-ffe8-4f0d-a661-b457df5de695
@@ -2536,6 +2584,14 @@ DTSTART:20261022T233000Z
 SUMMARY:🇯🇵💵🚀-🟡-National Consumer Price Index (YoY)
 UID:e28e825d-8db8-4729-a523-e7d1531ec3c0
 URL:https://www.fxstreet.com/economic-calendar/event/7f15ca74-c327-4eb6-b76f-d0783f9b14e5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Capital Flows
+DTEND:20261217T005000Z
+DTSTART:20261216T235000Z
+SUMMARY:🇯🇵💸🌊-🟡-Exports (YoY)
+UID:7801e041-e0ca-458d-9d31-7315f700241f
+URL:https://www.fxstreet.com/economic-calendar/event/4cba97ab-ffe8-4f0d-a661-b457df5de695
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
