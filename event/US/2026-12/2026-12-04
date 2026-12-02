@@ -211,7 +211,7 @@
     "periodType": "MONTH",
     "actual": null,
     "revised": null,
-    "consensus": 52.5,
+    "consensus": 53.0,
     "ratioDeviation": null,
     "previous": 51.5,
     "isBetterThanExpected": null,
@@ -226,7 +226,7 @@
     "isPreliminary": true,
     "isReport": false,
     "isSpeech": false,
-    "lastUpdated": 1796032818,
+    "lastUpdated": 1796212840,
     "previousIsPreliminary": false,
     "categoryId": "e229c890-80fc-40f3-b6f4-b658f3a02635",
     "hasHistorical": true

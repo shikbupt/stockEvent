@@ -1777,6 +1777,14 @@ UID:555c359a-6a67-4c48-87c6-9e3b1eedb87a
 URL:https://www.fxstreet.com/economic-calendar/event/f43e2f79-c8bf-4566-ae97-bf3ba0048afb
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270302T003000Z
+DTSTART:20270301T233000Z
+SUMMARY:🇯🇵👷💼-🟡-Unemployment Rate
+UID:23da1de4-fcc8-4c1f-b675-d10c2245746e
+URL:https://www.fxstreet.com/economic-calendar/event/b892c6ef-e1d0-4944-9ee1-e28f10a0a335
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
 DTEND:20260331T005000Z
 DTSTART:20260330T235000Z

@@ -37,7 +37,7 @@
     "periodType": null,
     "actual": null,
     "revised": null,
-    "consensus": null,
+    "consensus": 4.25,
     "ratioDeviation": null,
     "previous": 4.0,
     "isBetterThanExpected": null,
@@ -52,7 +52,7 @@
     "isPreliminary": false,
     "isReport": false,
     "isSpeech": false,
-    "lastUpdated": 1793210435,
+    "lastUpdated": 1796234411,
     "previousIsPreliminary": false,
     "categoryId": "9c4a731a-d993-4d55-89f3-dc707cc1d596",
     "hasHistorical": true

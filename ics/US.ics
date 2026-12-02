@@ -1537,6 +1537,14 @@ UID:dee1e29c-9dcb-4dbe-abc5-fdbb2b3ece70
 URL:https://www.fxstreet.com/economic-calendar/event/b31ce2fd-dcc8-45a5-9c33-db417e6d939d
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270302T160000Z
+DTSTART:20270302T150000Z
+SUMMARY:🇺🇸🏭📈-🟡-Factory Orders (MoM)
+UID:62213ba6-eb9c-4965-90b8-4369829d9d84
+URL:https://www.fxstreet.com/economic-calendar/event/583bbfd1-2cf5-4f17-823e-e5ce34f91f49
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
 DTEND:20260826T133000Z
 DTSTART:20260826T123000Z
@@ -9797,6 +9805,14 @@ DTSTART:20260303T151000Z
 SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Schmid speech
 UID:8166c8cf-43b1-4b74-bb63-c1db2dbb7959
 URL:https://www.fxstreet.com/economic-calendar/event/52a4f9fb-270a-4f85-bd92-c8effdcf8857
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270302T160000Z
+DTSTART:20270302T150000Z
+SUMMARY:🇺🇸👷💼-🟡-JOLTS Job Openings
+UID:1697e364-29af-42b8-9025-064880853ac9
+URL:https://www.fxstreet.com/economic-calendar/event/9ba65d91-c2d2-4e4b-b6f3-dfe3677dc980
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
