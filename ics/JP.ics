@@ -2226,6 +2226,14 @@ UID:f2dd832c-4a95-4777-9502-4f5a8cc032da
 URL:https://www.fxstreet.com/economic-calendar/event/06941439-9d52-4c0d-8d16-d64c86f98c8c
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20261224T070000Z
+DTSTART:20261224T060000Z
+SUMMARY:🇯🇵🏛️⚖️-🔴-BoJ Governor Ueda speech
+UID:f78e4046-819e-4add-9fd6-c2561aaaff16
+URL:https://www.fxstreet.com/economic-calendar/event/f43e2f79-c8bf-4566-ae97-bf3ba0048afb
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20260219T005000Z
 DTSTART:20260218T235000Z

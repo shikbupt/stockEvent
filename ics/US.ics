@@ -3342,6 +3342,14 @@ UID:a1cb3fc8-15f2-4f3a-89d8-56b6dc46d394
 URL:https://www.fxstreet.com/economic-calendar/event/608ffc81-99e8-4b1c-b673-633100761034
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks\n票委-8.2
+DTEND:20261211T200000Z
+DTSTART:20261211T190000Z
+SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Waller speech
+UID:b1cb9d50-4008-4d52-b12f-b8af2c5f6976
+URL:https://www.fxstreet.com/economic-calendar/event/ad33871b-d7b2-4dec-b301-eae4a1b43564
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
 DTEND:20260916T190000Z
 DTSTART:20260916T180000Z
@@ -6197,6 +6205,14 @@ DTSTART:20260625T123000Z
 SUMMARY:🇺🇸🛍️💳-🟡-Personal Consumption Expenditures Prices (QoQ)
 UID:d9122622-bc67-461f-b48b-02c6a8bc6bbf
 URL:https://www.fxstreet.com/economic-calendar/event/abe8c7b9-6faa-4c4f-8a08-a876c530d80f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks\n票委-7.7
+DTEND:20261211T201500Z
+DTSTART:20261211T191500Z
+SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Cook speech
+UID:187d3cdb-d7b3-4584-8bf2-d8fefbcddfca
+URL:https://www.fxstreet.com/economic-calendar/event/86e26884-a1b0-4529-9f7f-2ea7e454de99
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
@@ -9432,6 +9448,14 @@ UID:67ab3c2d-4548-49c4-a736-e463a4cf5649
 URL:https://www.fxstreet.com/economic-calendar/event/f1507617-7378-4df3-88f1-c35ae395018a
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270304T143000Z
+DTSTART:20270304T133000Z
+SUMMARY:🇺🇸👷💼-🟡-Unit Labor Costs
+UID:d984a6c8-7c32-4ab4-a788-9132c30f297e
+URL:https://www.fxstreet.com/economic-calendar/event/3a2664c0-d491-482c-b446-e62eded13d9f
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks\n票委-7.4
 DTEND:20260903T200000Z
 DTSTART:20260903T190000Z
@@ -9687,6 +9711,14 @@ UID:0b24c62d-848d-4b57-8207-9ed5e8bdf46b
 URL:https://www.fxstreet.com/economic-calendar/event/c707d7d3-5893-48c2-bfa1-b816e622ea42
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270304T113000Z
+DTSTART:20270304T103000Z
+SUMMARY:🇺🇸👷💼-🟡-Challenger Job Cuts
+UID:47dd8e30-1e17-4bb5-a474-3693eb1b2519
+URL:https://www.fxstreet.com/economic-calendar/event/a25fb503-3399-4cb2-9c48-b335a966faf7
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20260727T133000Z
 DTSTART:20260727T123000Z
@@ -9773,6 +9805,14 @@ DTSTART:20261027T130000Z
 SUMMARY:🇺🇸💵🚀-🟡-Housing Price Index (MoM)
 UID:0a46270c-bb17-48d2-b040-e665fb098048
 URL:https://www.fxstreet.com/economic-calendar/event/24046b7e-055b-4c30-8c14-4cb0b064815c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270304T143000Z
+DTSTART:20270304T133000Z
+SUMMARY:🇺🇸👷💼-🟡-Nonfarm Productivity
+UID:8d71a61a-bbc0-426b-81e2-d330c8e07f4e
+URL:https://www.fxstreet.com/economic-calendar/event/935af7fa-c58d-4541-ae15-95a42ecd980a
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
@@ -10564,6 +10604,14 @@ DTSTART:20261209T193000Z
 SUMMARY:🇺🇸🏛️⚖️-🔴-FOMC Press Conference
 UID:e65f5992-b1d8-42a2-8660-e6d84ae40eec
 URL:https://www.fxstreet.com/economic-calendar/event/85c6fa5f-a497-4f0d-a73f-648c6c837b4d
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270304T143000Z
+DTSTART:20270304T133000Z
+SUMMARY:🇺🇸👷💼-🟡-Initial Jobless Claims
+UID:b6a11cae-026d-42c5-8618-15bc7d506d8f
+URL:https://www.fxstreet.com/economic-calendar/event/9c689bbf-af2a-4f65-81a8-c5f5e2b78d70
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
