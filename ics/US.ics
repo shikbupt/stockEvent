@@ -658,6 +658,14 @@ UID:e90591ee-54b0-444a-a903-5193f079eefa
 URL:https://www.fxstreet.com/economic-calendar/event/fd5a3b53-db1c-4ec4-8393-ff91ca73a272
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270305T143000Z
+DTSTART:20270305T133000Z
+SUMMARY:🇺🇸👷💼-🔴-Average Hourly Earnings (YoY)
+UID:fd61e0fb-6f48-44ea-b8a5-a23043e8fed4
+URL:https://www.fxstreet.com/economic-calendar/event/f9978a1f-510f-4a64-895c-6ca8f13d4522
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20260603T150000Z
 DTSTART:20260603T140000Z
@@ -3188,6 +3196,14 @@ DTSTART:20260826T123000Z
 SUMMARY:🇺🇸🏭📈-🟡-Durable Goods Orders ex Transportation
 UID:ae80a45e-17f8-4737-bf4a-04bfc3a20be3
 URL:https://www.fxstreet.com/economic-calendar/event/c3e32c5d-7b1d-4b52-8a13-2fbc9c7711a8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270305T143000Z
+DTSTART:20270305T133000Z
+SUMMARY:🇺🇸👷💼-🔴-Nonfarm Payrolls
+UID:1f9372c6-612c-43b0-b4e9-9237c11a79c3
+URL:https://www.fxstreet.com/economic-calendar/event/9cdf56fd-99e4-4026-aa99-2b6c0ca92811
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
@@ -6024,6 +6040,14 @@ UID:d95bb0fc-7e01-4627-9242-1135dc5613c8
 URL:https://www.fxstreet.com/economic-calendar/event/9c689bbf-af2a-4f65-81a8-c5f5e2b78d70
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270305T143000Z
+DTSTART:20270305T133000Z
+SUMMARY:🇺🇸👷💼-🟡-Labor Force Participation Rate
+UID:2f754e06-c6be-43d1-950c-a01e2f837808
+URL:https://www.fxstreet.com/economic-calendar/event/aec78791-08e0-4e06-b331-bbe5b34f879b
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks\n票委-6
 DTEND:20260617T193000Z
 DTSTART:20260617T183000Z
@@ -8215,6 +8239,14 @@ DTSTART:20260731T140000Z
 SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Logan speech
 UID:c44d2a3c-749f-4756-a3bf-2d80c0f2cfbc
 URL:https://www.fxstreet.com/economic-calendar/event/9d68299d-9e80-400c-a0bb-67ea47a1c84f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270305T143000Z
+DTSTART:20270305T133000Z
+SUMMARY:🇺🇸👷💼-🟡-U6 Underemployment Rate
+UID:4f18f30e-6966-4969-8790-fa97c8040425
+URL:https://www.fxstreet.com/economic-calendar/event/b31ce2fd-dcc8-45a5-9c33-db417e6d939d
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
@@ -10917,6 +10949,14 @@ UID:04962c5f-cd9c-495b-8c2c-aca2f1afa8e4
 URL:https://www.fxstreet.com/economic-calendar/event/4e5451a7-1e3b-4f83-8196-6ddba0ac6580
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270305T143000Z
+DTSTART:20270305T133000Z
+SUMMARY:🇺🇸👷💼-🔴-Average Hourly Earnings (MoM)
+UID:2ec26754-49a9-41ea-898c-b8f97f42ca7b
+URL:https://www.fxstreet.com/economic-calendar/event/b7abce59-89c3-42cc-8696-c4b6877cdee3
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks\n票委-7.9
 DTEND:20261117T151000Z
 DTSTART:20261117T141000Z
@@ -10995,6 +11035,14 @@ DTSTART:20260923T134500Z
 SUMMARY:🇺🇸🏭📈-🟡-S&P Global Composite PMI
 UID:4bcb1e02-72f0-42d1-867b-85958e546228
 URL:https://www.fxstreet.com/economic-calendar/event/ac172f6c-6b25-4a45-a986-c96789740c8b
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270305T143000Z
+DTSTART:20270305T133000Z
+SUMMARY:🇺🇸👷💼-🟡-Unemployment Rate
+UID:aa805854-9595-4712-81b1-e82eba10d7f0
+URL:https://www.fxstreet.com/economic-calendar/event/932c21fa-f664-40e1-a921-dbeb452f0081
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
