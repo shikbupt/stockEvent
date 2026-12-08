@@ -567,6 +567,14 @@ UID:b80f42d6-5a59-48d6-b713-16fc19ea32fa
 URL:https://www.fxstreet.com/economic-calendar/event/c3e65991-95b2-4f8e-8eae-12348778f9ad
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270308T003000Z
+DTSTART:20270307T233000Z
+SUMMARY:🇯🇵👷💼-🟡-Labor Cash Earnings (YoY)
+UID:8dd4d6a9-59bf-491a-8759-783953530b0e
+URL:https://www.fxstreet.com/economic-calendar/event/02a39051-34c7-41ba-a029-5c766dc2e302
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
 DTEND:20261223T005000Z
 DTSTART:20261222T235000Z
@@ -1988,6 +1996,14 @@ DTSTART:20260520T235000Z
 SUMMARY:🇯🇵💸🌊-🟡-Exports (YoY)
 UID:de758605-d714-448a-ba0c-8201aa1ec98e
 URL:https://www.fxstreet.com/economic-calendar/event/4cba97ab-ffe8-4f0d-a661-b457df5de695
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Capital Flows
+DTEND:20270308T005000Z
+DTSTART:20270307T235000Z
+SUMMARY:🇯🇵💸🌊-🟡-Current Account n.s.a.
+UID:8949b83c-a05e-4c49-b403-19e4b9cea374
+URL:https://www.fxstreet.com/economic-calendar/event/c3e65991-95b2-4f8e-8eae-12348778f9ad
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
