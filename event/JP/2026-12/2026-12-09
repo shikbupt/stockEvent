@@ -1,0 +1,36 @@
+[
+  {
+    "speech": {
+      "score": 9.2,
+      "isVotingMember": true,
+      "averageScore": 7.6
+    },
+    "isScoreTrackable": true,
+    "id": "098a2915-34d1-49a8-84be-d3b28f1ee980",
+    "eventId": "f43e2f79-c8bf-4566-ae97-bf3ba0048afb",
+    "dateUtc": "2026-12-09T06:20:49.067Z",
+    "periodDateUtc": null,
+    "periodType": null,
+    "actual": null,
+    "revised": null,
+    "consensus": null,
+    "ratioDeviation": null,
+    "previous": null,
+    "isBetterThanExpected": null,
+    "name": "BoJ Governor Ueda speech",
+    "countryCode": "JP",
+    "currencyCode": "JPY",
+    "unit": null,
+    "potency": null,
+    "volatility": "HIGH",
+    "isAllDay": false,
+    "isTentative": false,
+    "isPreliminary": false,
+    "isReport": false,
+    "isSpeech": true,
+    "lastUpdated": 1796797264,
+    "previousIsPreliminary": false,
+    "categoryId": "c94405b5-5f85-4397-ab11-002a481c4b92",
+    "hasHistorical": true
+  }
+]

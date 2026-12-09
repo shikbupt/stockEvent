@@ -2030,6 +2030,14 @@ UID:c41caf8f-f865-439e-abb0-17a6a3b55929
 URL:https://www.fxstreet.com/economic-calendar/event/06941439-9d52-4c0d-8d16-d64c86f98c8c
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks\n票委-7.6
+DTEND:20261209T072049Z
+DTSTART:20261209T062049Z
+SUMMARY:🇯🇵🏛️⚖️-🔴-BoJ Governor Ueda speech
+UID:098a2915-34d1-49a8-84be-d3b28f1ee980
+URL:https://www.fxstreet.com/economic-calendar/event/f43e2f79-c8bf-4566-ae97-bf3ba0048afb
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260222
 DESCRIPTION:Category: Holidays
 SUMMARY:🇯🇵📅🎈--The Emperor's Birthday
