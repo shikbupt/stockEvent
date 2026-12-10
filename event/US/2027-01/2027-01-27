@@ -126,7 +126,7 @@
     "revised": null,
     "consensus": null,
     "ratioDeviation": null,
-    "previous": null,
+    "previous": 4.25,
     "isBetterThanExpected": null,
     "name": "Fed Interest Rate Decision",
     "countryCode": "US",
@@ -139,7 +139,7 @@
     "isPreliminary": false,
     "isReport": false,
     "isSpeech": false,
-    "lastUpdated": 1796234411,
+    "lastUpdated": 1796887402,
     "previousIsPreliminary": false,
     "categoryId": "9c4a731a-d993-4d55-89f3-dc707cc1d596",
     "hasHistorical": true
@@ -148,7 +148,7 @@
     "speech": {
       "score": null,
       "isVotingMember": null,
-      "averageScore": 7
+      "averageScore": 6.5
     },
     "isScoreTrackable": true,
     "id": "b60dfe46-3e2f-4257-a6d6-e275b061713d",
@@ -173,7 +173,7 @@
     "isPreliminary": false,
     "isReport": false,
     "isSpeech": true,
-    "lastUpdated": 1788789080,
+    "lastUpdated": 1796887417,
     "previousIsPreliminary": false,
     "categoryId": "c94405b5-5f85-4397-ab11-002a481c4b92",
     "hasHistorical": true
@@ -182,7 +182,7 @@
     "speech": {
       "score": null,
       "isVotingMember": null,
-      "averageScore": 7
+      "averageScore": 6.9
     },
     "isScoreTrackable": true,
     "id": "7ffe24b9-6acd-4ce3-8b46-ccc2967a9838",
