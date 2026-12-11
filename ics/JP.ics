@@ -655,6 +655,14 @@ UID:f841777e-c6d7-4363-82fe-fe47222c5773
 URL:https://www.fxstreet.com/economic-calendar/event/34a70f0a-084b-41da-bbaf-a98d6def9ba7
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270311T005000Z
+DTSTART:20270310T235000Z
+SUMMARY:🇯🇵🏭📈-🟡-Gross Domestic Product Deflator (YoY)
+UID:93ab3611-53de-4765-bb60-87c6e86abe16
+URL:https://www.fxstreet.com/economic-calendar/event/e7fe39f1-8269-42c8-ae80-bc05eb2b9441
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
 DTEND:20270122T003000Z
 DTSTART:20270121T233000Z
@@ -1392,6 +1400,14 @@ DTEND:20261208T005000Z
 DTSTART:20261207T235000Z
 SUMMARY:🇯🇵🏭📈-🟡-Gross Domestic Product Annualized
 UID:40e118e1-20b4-4468-ac7c-d14cc6ef7002
+URL:https://www.fxstreet.com/economic-calendar/event/6ca644c2-2423-4b0a-afac-be3190415639
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270311T005000Z
+DTSTART:20270310T235000Z
+SUMMARY:🇯🇵🏭📈-🟡-Gross Domestic Product Annualized
+UID:c3d03bc3-4d9c-458d-87de-97c7e2f3376c
 URL:https://www.fxstreet.com/economic-calendar/event/6ca644c2-2423-4b0a-afac-be3190415639
 END:VEVENT
 BEGIN:VEVENT
@@ -2488,6 +2504,14 @@ DTSTART:20260930T235000Z
 SUMMARY:🇯🇵🏭📈-🟡-Tankan Large All Industry Capex
 UID:cd93d3e0-7d50-48e0-88aa-fca08e8c993d
 URL:https://www.fxstreet.com/economic-calendar/event/17de8561-b76e-48e0-acbf-c71872b08511
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270311T005000Z
+DTSTART:20270310T235000Z
+SUMMARY:🇯🇵🏭📈-🔴-Gross Domestic Product (QoQ)
+UID:6c856ab9-24d2-4b08-aad0-1cddbb0e552c
+URL:https://www.fxstreet.com/economic-calendar/event/523c3261-8d74-4252-a3fc-cb03c3e3b0b3
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Capital Flows

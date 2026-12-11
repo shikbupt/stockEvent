@@ -1,9 +1,9 @@
 [
   {
     "speech": {
-      "score": null,
+      "score": 7.2,
       "isVotingMember": false,
-      "averageScore": 7.3
+      "averageScore": 7.2
     },
     "isScoreTrackable": true,
     "id": "a4ead147-7050-40ca-af72-c0aef3ea80bf",
@@ -28,7 +28,7 @@
     "isPreliminary": false,
     "isReport": false,
     "isSpeech": true,
-    "lastUpdated": 1796392018,
+    "lastUpdated": 1797001059,
     "previousIsPreliminary": false,
     "categoryId": "c94405b5-5f85-4397-ab11-002a481c4b92",
     "hasHistorical": true
