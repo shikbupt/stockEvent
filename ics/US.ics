@@ -3414,7 +3414,7 @@ UID:a1cb3fc8-15f2-4f3a-89d8-56b6dc46d394
 URL:https://www.fxstreet.com/economic-calendar/event/608ffc81-99e8-4b1c-b673-633100761034
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Category: Central Banks\n票委-8.2
+DESCRIPTION:Category: Central Banks\n票委-7.7
 DTEND:20261211T200000Z
 DTSTART:20261211T190000Z
 SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Waller speech
@@ -4315,6 +4315,14 @@ UID:01514793-5074-4c36-81fc-699074168b97
 URL:https://www.fxstreet.com/economic-calendar/event/ac172f6c-6b25-4a45-a986-c96789740c8b
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270312T133000Z
+DTSTART:20270312T123000Z
+SUMMARY:🇺🇸💵🚀-🟡-Producer Price Index (YoY)
+UID:a7092fcc-8e49-4c69-81f3-76fef85eb43d
+URL:https://www.fxstreet.com/economic-calendar/event/0bedb3be-170a-4cd6-a88e-18ba59647bd2
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20260304T160000Z
 DTSTART:20260304T150000Z
@@ -4712,6 +4720,14 @@ DESCRIPTION:Category: Holidays
 SUMMARY:🇺🇸📅🎈--Martin L. King's Birthday
 UID:3bc61cb7-8016-4001-b37f-0b984aa35bdc
 URL:https://www.fxstreet.com/economic-calendar/event/35676bf7-7629-4dc0-ad1c-b7a43f703182
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270312T133000Z
+DTSTART:20270312T123000Z
+SUMMARY:🇺🇸💵🚀-🟡-Producer Price Index ex Food & Energy (MoM)
+UID:7fdede6b-fc04-4e2c-9588-466987566fa4
+URL:https://www.fxstreet.com/economic-calendar/event/af5d396d-eff7-4023-add2-5a208861e63d
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
@@ -6312,6 +6328,14 @@ URL:https://www.fxstreet.com/economic-calendar/event/24046b7e-055b-4c30-8c14-4cb
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
+DTEND:20270312T150000Z
+DTSTART:20270312T140000Z
+SUMMARY:🇺🇸🛍️💳-🟡-Michigan Consumer Expectations Index
+UID:1e932f88-217d-460b-b229-e3a9dbccc1dd
+URL:https://www.fxstreet.com/economic-calendar/event/555f4f73-4d16-4817-b068-7a2f70e3fbc8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
 DTEND:20260306T143000Z
 DTSTART:20260306T133000Z
 SUMMARY:🇺🇸🛍️💳-🟡-Retail Sales ex Autos (MoM)
@@ -7102,6 +7126,14 @@ URL:https://www.fxstreet.com/economic-calendar/event/86e26884-a1b0-4529-9f7f-2ea
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
+DTEND:20270312T133000Z
+DTSTART:20270312T123000Z
+SUMMARY:🇺🇸💵🚀-🟡-Producer Price Index (MoM)
+UID:9c252fc0-2c44-4f4e-bdec-0e1fb12e87ba
+URL:https://www.fxstreet.com/economic-calendar/event/a4ee30f4-d722-45e1-90da-ac20acf9b6c3
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
 DTEND:20270303T160000Z
 DTSTART:20270303T150000Z
 SUMMARY:🇺🇸💵🚀-🟡-ISM Services Prices Paid
@@ -7410,6 +7442,14 @@ DTSTART:20260630T140000Z
 SUMMARY:🇺🇸🛍️💳-🟡-Consumer Confidence
 UID:980e16bd-5951-44a3-a5c6-ef9c0692effa
 URL:https://www.fxstreet.com/economic-calendar/event/0391ac9e-1073-4a93-90fd-f9427303ab00
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20261211T170000Z
+DTSTART:20261211T160000Z
+SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Barkin speech
+UID:fba03f63-d0b4-4dd7-9d09-6177ab3444b1
+URL:https://www.fxstreet.com/economic-calendar/event/a384a045-94b1-4508-bd69-80a1f7931bf5
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
@@ -8073,6 +8113,14 @@ UID:a234972f-6bff-467d-95f7-f65e92fc74ca
 URL:https://www.fxstreet.com/economic-calendar/event/52a4f9fb-270a-4f85-bd92-c8effdcf8857
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270312T150000Z
+DTSTART:20270312T140000Z
+SUMMARY:🇺🇸💵🚀-🟡-UoM 5-year Consumer Inflation Expectation
+UID:69c35aef-7928-4265-9f44-cbbfdad9029e
+URL:https://www.fxstreet.com/economic-calendar/event/375f089e-b51b-4c95-9217-188bb36803f3
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
 DTEND:20260421T133000Z
 DTSTART:20260421T123000Z
@@ -8414,6 +8462,14 @@ DTSTART:20260915T123000Z
 SUMMARY:🇺🇸🏭📈-🟡-NY Empire State Manufacturing Index
 UID:39da28c4-1e12-48d7-9fe1-ec7c0080c68c
 URL:https://www.fxstreet.com/economic-calendar/event/ad033dfa-c8e7-4d1a-aea8-128bd69bb67a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270312T133000Z
+DTSTART:20270312T123000Z
+SUMMARY:🇺🇸💵🚀-🔴-Producer Price Index ex Food & Energy (YoY)
+UID:0e7bd5e5-31b9-4283-9b06-3b7d0abc43a9
+URL:https://www.fxstreet.com/economic-calendar/event/ae8bd4b2-1a5f-4b9f-9b9c-6df04d23faee
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
@@ -9016,6 +9072,14 @@ UID:3e882694-dd74-4fae-a29a-d20098a1c906
 URL:https://www.fxstreet.com/economic-calendar/event/c28721ec-1bde-4fa5-bba7-86a3755288ca
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270312T150000Z
+DTSTART:20270312T140000Z
+SUMMARY:🇺🇸🛍️💳-🔴-Michigan Consumer Sentiment Index
+UID:024c4780-d0fc-41b4-9091-d5b128c6458d
+URL:https://www.fxstreet.com/economic-calendar/event/608ffc81-99e8-4b1c-b673-633100761034
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks\n票委-5
 DTEND:20260305T191500Z
 DTSTART:20260305T181500Z
@@ -9613,6 +9677,14 @@ DTSTART:20260429T123000Z
 SUMMARY:🇺🇸🏭📈-🟡-Durable Goods Orders ex Defense
 UID:e06addbd-f827-4684-97ff-85f2279db4a8
 URL:https://www.fxstreet.com/economic-calendar/event/0d872a32-e842-4d0c-8cac-61da3e5c2366
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270312T150000Z
+DTSTART:20270312T140000Z
+SUMMARY:🇺🇸💵🚀-🟡-UoM 1-year Consumer Inflation Expectations
+UID:f19457f2-2c04-428e-ad49-26945661769f
+URL:https://www.fxstreet.com/economic-calendar/event/194c5bef-886a-48a1-aa8e-5ff4067c27ac
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
@@ -11235,6 +11307,14 @@ DTSTART:20270114T133000Z
 SUMMARY:🇺🇸💵🚀-🔴-Consumer Price Index ex Food & Energy (YoY)
 UID:d7916369-143f-4fc8-9ecd-a5a7cefb90c2
 URL:https://www.fxstreet.com/economic-calendar/event/9ae5cf07-55da-4f0f-b21d-f6f0835731d9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Politics
+DTEND:20270311T200000Z
+DTSTART:20270311T190000Z
+SUMMARY:🇺🇸🌍🤝-🟡-Monthly Budget Statement
+UID:5ccaa8f4-2749-4e10-88a1-74eef9c89efe
+URL:https://www.fxstreet.com/economic-calendar/event/cba6f39e-5566-4fc8-86b3-1d0771fd5e3b
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
