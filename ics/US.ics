@@ -1618,8 +1618,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/c28721ec-1bde-4fa5-bba7-86a
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
-DTEND:20261214T143000Z
-DTSTART:20261214T133000Z
+DTEND:20261214T141000Z
+DTSTART:20261214T131000Z
 SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Musalem speech
 UID:f5279fd9-2710-42d1-ba2f-9dce1af59bb5
 URL:https://www.fxstreet.com/economic-calendar/event/0d397375-0b4e-4883-8279-8427d07a2aba
@@ -4337,6 +4337,13 @@ DTSTART:20261223T133000Z
 SUMMARY:🇺🇸💵🚀-🔴-Core Personal Consumption Expenditures - Price Index (YoY)
 UID:8333849d-bc3a-4ad4-ba4f-53ce6a3ba79c
 URL:https://www.fxstreet.com/economic-calendar/event/fd5a3b53-db1c-4ec4-8393-ff91ca73a272
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270314
+DESCRIPTION:Category: Politics
+SUMMARY:🇺🇸🌍🤝--Daylight Saving Time 
+UID:a8817804-f521-40d5-9c0d-c43d9a4c943d
+URL:https://www.fxstreet.com/economic-calendar/event/a2404b26-b482-43d6-8ffb-52f6ef59129a
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
