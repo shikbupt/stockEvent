@@ -3948,8 +3948,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/94b5a38c-5bf5-4f48-b286-177
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
-DTEND:20261230T143000Z
-DTSTART:20261230T133000Z
+DTEND:20261231T143000Z
+DTSTART:20261231T133000Z
 SUMMARY:🇺🇸👷💼-🟡-Initial Jobless Claims
 UID:0a3b2a6a-1eb0-45e7-b9eb-60b697859588
 URL:https://www.fxstreet.com/economic-calendar/event/9c689bbf-af2a-4f65-81a8-c5f5e2b78d70
@@ -7108,6 +7108,14 @@ UID:7dc96aa7-1c74-4d23-b131-e9491d424dd4
 URL:https://www.fxstreet.com/economic-calendar/event/5085ec6f-0c90-43d0-83f0-b936a41da1e7
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270315T141500Z
+DTSTART:20270315T131500Z
+SUMMARY:🇺🇸🏭📈-🟡-Industrial Production (MoM)
+UID:c478eb43-4f48-450d-98cd-c044c2e6944c
+URL:https://www.fxstreet.com/economic-calendar/event/2635188a-b377-4179-864c-029cad0ed529
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
 DTEND:20261014T133000Z
 DTSTART:20261014T123000Z
@@ -7846,6 +7854,14 @@ DTSTART:20270218T133000Z
 SUMMARY:🇺🇸🏭📈-🟡-Philadelphia Fed Manufacturing Survey
 UID:5f3056d2-acca-4d5f-a805-3e0eead608d7
 URL:https://www.fxstreet.com/economic-calendar/event/7d4bfaef-42f7-4b25-afdb-871aa3c41505
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270315T133000Z
+DTSTART:20270315T123000Z
+SUMMARY:🇺🇸🏭📈-🟡-NY Empire State Manufacturing Index
+UID:e51a4296-a193-4f39-9833-83e32e077c24
+URL:https://www.fxstreet.com/economic-calendar/event/ad033dfa-c8e7-4d1a-aea8-128bd69bb67a
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
