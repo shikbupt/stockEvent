@@ -66,6 +66,14 @@ UID:97e52105-4cb2-4d45-a355-15bec2fb6ea1
 URL:https://www.fxstreet.com/economic-calendar/event/748763af-c275-488a-830b-e2698b6f6771
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Capital Flows
+DTEND:20270317T005000Z
+DTSTART:20270316T235000Z
+SUMMARY:🇯🇵💸🌊-🟡-Adjusted Merchandise Trade Balance
+UID:22fa1fbf-5c68-4afd-83b4-02521c79c088
+URL:https://www.fxstreet.com/economic-calendar/event/8f9f3b4b-f962-43cc-b1a5-04c652aaa3aa
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
 DTEND:20260501T003000Z
 DTSTART:20260430T233000Z
@@ -400,6 +408,14 @@ UID:fa526b47-3a65-4fba-9b96-dbaa61cc292d
 URL:https://www.fxstreet.com/economic-calendar/event/34a70f0a-084b-41da-bbaf-a98d6def9ba7
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Capital Flows
+DTEND:20270317T005000Z
+DTSTART:20270316T235000Z
+SUMMARY:🇯🇵💸🌊-🟡-Merchandise Trade Balance Total
+UID:8e350f19-39dc-4240-8b6e-a5faf46602aa
+URL:https://www.fxstreet.com/economic-calendar/event/1870b718-adc1-4067-b324-740b8e3e64b8
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
 DTEND:20270226T003000Z
 DTSTART:20270225T233000Z
@@ -565,6 +581,14 @@ DTSTART:20260308T235000Z
 SUMMARY:🇯🇵💸🌊-🟡-Current Account n.s.a.
 UID:b80f42d6-5a59-48d6-b713-16fc19ea32fa
 URL:https://www.fxstreet.com/economic-calendar/event/c3e65991-95b2-4f8e-8eae-12348778f9ad
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Capital Flows
+DTEND:20270317T005000Z
+DTSTART:20270316T235000Z
+SUMMARY:🇯🇵💸🌊-🟡-Exports (YoY)
+UID:c3323e1f-a6bd-4b57-b37c-49c0e86c866e
+URL:https://www.fxstreet.com/economic-calendar/event/4cba97ab-ffe8-4f0d-a661-b457df5de695
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
@@ -1034,6 +1058,14 @@ DTSTART:20261116T040000Z
 SUMMARY:🇯🇵🏛️⚖️-🟡-BoJ's Takata speech
 UID:888a2f71-99ec-4a3d-b1dd-0f0cef90187f
 URL:https://www.fxstreet.com/economic-calendar/event/343fc0a2-2e77-4dd7-bf24-1e40f5371ab7
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Capital Flows
+DTEND:20270317T005000Z
+DTSTART:20270316T235000Z
+SUMMARY:🇯🇵💸🌊-🟡-Imports (YoY)
+UID:a9ec419e-2b0a-4297-9335-55888fd2bbc8
+URL:https://www.fxstreet.com/economic-calendar/event/6061b3a4-e0fd-424d-b38f-9e20de47eaad
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
