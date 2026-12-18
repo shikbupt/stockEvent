@@ -3406,6 +3406,14 @@ UID:c4e9ca48-821a-4405-8a95-f30d93b0c6d0
 URL:https://www.fxstreet.com/economic-calendar/event/932c21fa-f664-40e1-a921-dbeb452f0081
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Interest Rates
+DTEND:20270317T190000Z
+DTSTART:20270317T180000Z
+SUMMARY:🇺🇸🏦🛠️-🔴-Fed Interest Rate Decision
+UID:1f0d4172-b895-4548-a4d9-df431c711edd
+URL:https://www.fxstreet.com/economic-calendar/event/fcfae951-09a7-449e-b6fe-525e1335aaba
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20261116T143000Z
 DTSTART:20261116T133000Z
@@ -3578,6 +3586,14 @@ DTSTART:20260528T141500Z
 SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Musalem speech
 UID:68b2b9cb-6ed8-4c89-aae1-926f39425154
 URL:https://www.fxstreet.com/economic-calendar/event/0d397375-0b4e-4883-8279-8427d07a2aba
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20270317T190000Z
+DTSTART:20270317T180000Z
+SUMMARY:🇺🇸🏛️⚖️-🔴-Interest Rate Projections - Current
+UID:7c60b192-cf31-4753-af61-4863de35a2ec
+URL:https://www.fxstreet.com/economic-calendar/event/f870882c-d949-461e-9338-6885e15ac33b
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260418
@@ -4387,6 +4403,14 @@ URL:https://www.fxstreet.com/economic-calendar/event/44cc0a73-7d9a-45aa-a947-2b7
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
+DTEND:20270317T190000Z
+DTSTART:20270317T180000Z
+SUMMARY:🇺🇸🏛️⚖️-🔴-Interest Rate Projections - Longer
+UID:81bc18ec-96ec-43bf-abd8-c123381c3192
+URL:https://www.fxstreet.com/economic-calendar/event/c2d0d1f4-9ab5-4777-b866-358875a375cd
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
 DTEND:20260410T130000Z
 DTSTART:20260410T120000Z
 SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Daly speech
@@ -5134,6 +5158,14 @@ DTSTART:20260911T140000Z
 SUMMARY:🇺🇸🛍️💳-🟡-Michigan Consumer Expectations Index
 UID:2b5996ff-b9c0-4fb1-8a71-ed78df79b72d
 URL:https://www.fxstreet.com/economic-calendar/event/555f4f73-4d16-4817-b068-7a2f70e3fbc8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270317T133000Z
+DTSTART:20270317T123000Z
+SUMMARY:🇺🇸🛍️💳-🔴-Retail Sales Control Group
+UID:fadb1514-f836-4276-b774-4a1838c9e32f
+URL:https://www.fxstreet.com/economic-calendar/event/a2a2843d-443a-480a-b83a-a8f0dd0c3f04
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Housing Market
@@ -6534,6 +6566,14 @@ UID:34dd37a9-8984-40f2-91b5-37daf3680edb
 URL:https://www.fxstreet.com/economic-calendar/event/fd5a3b53-db1c-4ec4-8393-ff91ca73a272
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20270317T190000Z
+DTSTART:20270317T180000Z
+SUMMARY:🇺🇸🏛️⚖️-🔴-Interest Rate Projections - 2nd year
+UID:e1626f80-5c0b-40b2-bed2-131f7c7290ad
+URL:https://www.fxstreet.com/economic-calendar/event/44c34b50-9c5c-4f85-8c7e-505c0d12479f
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
 DTEND:20260424T150000Z
 DTSTART:20260424T140000Z
@@ -7114,6 +7154,14 @@ DTSTART:20260623T134500Z
 SUMMARY:🇺🇸🏭📈-🔴-S&P Global Services PMI
 UID:7dc96aa7-1c74-4d23-b131-e9491d424dd4
 URL:https://www.fxstreet.com/economic-calendar/event/5085ec6f-0c90-43d0-83f0-b936a41da1e7
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20261217T134249Z
+DTSTART:20261217T124249Z
+SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Hammack speech
+UID:f6563a62-8d62-45f9-8c72-7d5282a5d9d9
+URL:https://www.fxstreet.com/economic-calendar/event/c707d7d3-5893-48c2-bfa1-b816e622ea42
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
@@ -8519,6 +8567,14 @@ UID:55a0d0ae-95a2-4f94-a5c1-abc01bce4e97
 URL:https://www.fxstreet.com/economic-calendar/event/810bdd07-87cb-4e26-8dc2-db4841cdc0ff
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20270317T190000Z
+DTSTART:20270317T180000Z
+SUMMARY:🇺🇸🏛️⚖️-🔴-Interest Rate Projections - 1st year
+UID:8618e5fa-f155-45b6-b00d-1eb797af1976
+URL:https://www.fxstreet.com/economic-calendar/event/839a1fcb-92b7-4f25-a301-cb99df790e0d
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Housing Market
 DTEND:20260429T133005Z
 DTSTART:20260429T123005Z
@@ -9175,6 +9231,14 @@ UID:a8542e1a-f84e-4904-a65a-c0296a5d9497
 URL:https://www.fxstreet.com/economic-calendar/event/2e1d69f3-8273-4096-b01b-8d2034d4fade
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270317T133000Z
+DTSTART:20270317T123000Z
+SUMMARY:🇺🇸🛍️💳-🔴-Retail Sales (MoM)
+UID:81e78d16-ff7b-4eff-8439-bf63629e5e65
+URL:https://www.fxstreet.com/economic-calendar/event/31b216da-2502-4428-af5b-d3c54b68ebe4
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20260521T144500Z
 DTSTART:20260521T134500Z
@@ -9197,6 +9261,14 @@ DTSTART:20260227T133000Z
 SUMMARY:🇺🇸💵🚀-🟡-Producer Price Index (YoY)
 UID:f04027d1-701b-4cd4-97b9-b3c2aa384b76
 URL:https://www.fxstreet.com/economic-calendar/event/0bedb3be-170a-4cd6-a88e-18ba59647bd2
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20270317T190000Z
+DTSTART:20270317T180000Z
+SUMMARY:🇺🇸🏛️⚖️-🔴-Fed Monetary Policy Statement
+UID:9ddff595-f289-4df6-ae6c-0eaa63eb2edd
+URL:https://www.fxstreet.com/economic-calendar/event/bfd558c8-4ef8-409b-9588-6ee5978ccf31
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
@@ -9389,6 +9461,14 @@ DTSTART:20260916T180000Z
 SUMMARY:🇺🇸🏛️⚖️-🔴-Interest Rate Projections - Longer
 UID:6c1d5e6e-d2d5-4cbd-bbd8-f4191b45c93b
 URL:https://www.fxstreet.com/economic-calendar/event/c2d0d1f4-9ab5-4777-b866-358875a375cd
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20261217T144500Z
+DTSTART:20261217T134500Z
+SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Goolsbee speech
+UID:b2f6068f-7f31-4b4d-b7c6-adfeb4366fa6
+URL:https://www.fxstreet.com/economic-calendar/event/7928c38a-9491-4165-be36-94322686a296
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
@@ -9597,6 +9677,14 @@ DTSTART:20261014T094000Z
 SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Bowman speech
 UID:379299fb-8d97-4f84-ae27-5fd7c46f871d
 URL:https://www.fxstreet.com/economic-calendar/event/2bec3fa7-46ac-4427-8f64-9132fdddd232
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20270317T193000Z
+DTSTART:20270317T183000Z
+SUMMARY:🇺🇸🏛️⚖️-🔴-FOMC Press Conference
+UID:3da83ac4-0787-45b9-9e64-586323f46ddb
+URL:https://www.fxstreet.com/economic-calendar/event/85c6fa5f-a497-4f0d-a73f-648c6c837b4d
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks\n票委-5.8
@@ -9836,6 +9924,14 @@ DTSTART:20260305T123000Z
 SUMMARY:🇺🇸👷💼-🟡-Challenger Job Cuts
 UID:5feb9ffb-c1f1-4f4d-897d-fc527f185112
 URL:https://www.fxstreet.com/economic-calendar/event/a25fb503-3399-4cb2-9c48-b335a966faf7
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270317T133000Z
+DTSTART:20270317T123000Z
+SUMMARY:🇺🇸🛍️💳-🟡-Retail Sales ex Autos (MoM)
+UID:b259c3f2-388e-4da9-a590-955de9d1e29e
+URL:https://www.fxstreet.com/economic-calendar/event/27f14eda-e042-4f9c-8e96-1a94022eba00
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
@@ -10331,6 +10427,14 @@ DTSTART:20260807T123000Z
 SUMMARY:🇺🇸👷💼-🟡-Unemployment Rate
 UID:f52a7121-21db-4590-b677-f77e6308ff6a
 URL:https://www.fxstreet.com/economic-calendar/event/932c21fa-f664-40e1-a921-dbeb452f0081
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20270317T190000Z
+DTSTART:20270317T180000Z
+SUMMARY:🇺🇸🏛️⚖️-🔴-FOMC Economic Projections
+UID:0262d0b1-1f30-49c6-8a39-a96479252663
+URL:https://www.fxstreet.com/economic-calendar/event/65426360-38f5-4e0a-a00e-44eab46e8ec4
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks

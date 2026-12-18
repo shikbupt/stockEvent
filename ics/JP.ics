@@ -1825,6 +1825,14 @@ UID:555c359a-6a67-4c48-87c6-9e3b1eedb87a
 URL:https://www.fxstreet.com/economic-calendar/event/f43e2f79-c8bf-4566-ae97-bf3ba0048afb
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20270318T040000Z
+DTSTART:20270318T030000Z
+SUMMARY:🇯🇵🏛️⚖️-🔴-BoJ Monetary Policy Statement
+UID:1b14708e-e613-4baa-adf1-20cf9246a1f0
+URL:https://www.fxstreet.com/economic-calendar/event/b8f4149d-5c7f-4395-b9d8-3102c59ce3db
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
 DTEND:20270302T003000Z
 DTSTART:20270301T233000Z
@@ -2346,6 +2354,14 @@ UID:fc997228-b3f1-4f84-ae02-04ea6ef83162
 URL:https://www.fxstreet.com/economic-calendar/event/6ca644c2-2423-4b0a-afac-be3190415639
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Interest Rates
+DTEND:20270318T040000Z
+DTSTART:20270318T030000Z
+SUMMARY:🇯🇵🏦🛠️-🔴-BoJ Interest Rate Decision
+UID:f785d0e6-f728-4f4d-9290-571bf0bdef50
+URL:https://www.fxstreet.com/economic-calendar/event/8b3a0864-3ad8-4510-88a5-acaf0dc44ce0
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Capital Flows
 DTEND:20261021T005000Z
 DTSTART:20261020T235000Z
@@ -2755,8 +2771,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/6ca644c2-2423-4b0a-afac-be3
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Interest Rates
-DTEND:20261218T040000Z
-DTSTART:20261218T030000Z
+DTEND:20261218T035406Z
+DTSTART:20261218T025406Z
 SUMMARY:🇯🇵🏦🛠️-🔴-BoJ Interest Rate Decision
 UID:9f598e39-5cb7-4e2b-80eb-7161c3e7d67a
 URL:https://www.fxstreet.com/economic-calendar/event/8b3a0864-3ad8-4510-88a5-acaf0dc44ce0
