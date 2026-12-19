@@ -23,7 +23,7 @@
     "isPreliminary": false,
     "isReport": false,
     "isSpeech": false,
-    "lastUpdated": 1797562449,
+    "lastUpdated": 1797589456,
     "previousIsPreliminary": false,
     "categoryId": "9c4a731a-d993-4d55-89f3-dc707cc1d596",
     "hasHistorical": true
@@ -57,16 +57,16 @@
     "isPreliminary": false,
     "isReport": false,
     "isSpeech": true,
-    "lastUpdated": 1797552775,
+    "lastUpdated": 1797589487,
     "previousIsPreliminary": false,
     "categoryId": "c94405b5-5f85-4397-ab11-002a481c4b92",
     "hasHistorical": true
   },
   {
     "speech": {
-      "score": null,
+      "score": 7.4,
       "isVotingMember": null,
-      "averageScore": 7.7
+      "averageScore": 7.6
     },
     "isScoreTrackable": true,
     "id": "39c1b2a8-8eca-442c-80f4-c18ec32ac5aa",
@@ -91,7 +91,7 @@
     "isPreliminary": false,
     "isReport": false,
     "isSpeech": true,
-    "lastUpdated": 1789036581,
+    "lastUpdated": 1797589518,
     "previousIsPreliminary": false,
     "categoryId": "c94405b5-5f85-4397-ab11-002a481c4b92",
     "hasHistorical": true
