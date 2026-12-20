@@ -535,6 +535,13 @@ UID:d59b8a0f-2e49-4033-86b8-9a174950fb03
 URL:https://www.fxstreet.com/economic-calendar/event/a5214022-db91-4375-a325-492999dfe4d0
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270319
+DESCRIPTION:Category: Holidays
+SUMMARY:🇯🇵📅🎈--Vernal Equinox Day
+UID:6ec66fe7-8a94-48de-8c8a-94fb5cd78a51
+URL:https://www.fxstreet.com/economic-calendar/event/7bd9ef61-1295-4c1b-846c-3a09fb77fb8d
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Capital Flows
 DTEND:20260810T005000Z
 DTSTART:20260809T235000Z
