@@ -1146,6 +1146,14 @@ UID:01ee7c7e-2e50-40b8-ba5a-52e00f999f98
 URL:https://www.fxstreet.com/economic-calendar/event/3b4f3bf2-fe18-4e5d-86af-8edc17d68680
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270105T160000Z
+DTSTART:20270105T150000Z
+SUMMARY:🇺🇸💵🚀-🟡-ISM Manufacturing Prices Paid
+UID:01ee7c7e-2e50-40b8-ba5a-52e00f999f98
+URL:https://www.fxstreet.com/economic-calendar/event/3b4f3bf2-fe18-4e5d-86af-8edc17d68680
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20260528T133000Z
 DTSTART:20260528T123000Z
@@ -1457,6 +1465,14 @@ UID:aa5d6a14-d213-4ec0-ba62-f26596db3c2d
 URL:https://www.fxstreet.com/economic-calendar/event/79282c38-c914-4080-9f7f-a085c86ba308
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270105T160000Z
+DTSTART:20270105T150000Z
+SUMMARY:🇺🇸🏭📈-🟡-ISM Manufacturing New Orders Index
+UID:aa5d6a14-d213-4ec0-ba62-f26596db3c2d
+URL:https://www.fxstreet.com/economic-calendar/event/79282c38-c914-4080-9f7f-a085c86ba308
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
 DTEND:20260728T131500Z
 DTSTART:20260728T121500Z
@@ -1634,8 +1650,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/27f14eda-e042-4f9c-8e96-1a9
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
-DTEND:20270106T160000Z
-DTSTART:20270106T150000Z
+DTEND:20270107T160000Z
+DTSTART:20270107T150000Z
 SUMMARY:🇺🇸👷💼-🟡-ISM Services Employment Index
 UID:8e751f99-8136-45bd-820d-9d6f53c7acbf
 URL:https://www.fxstreet.com/economic-calendar/event/6ea5ed9b-d9f0-4e87-8f81-7ec89b5e2f12
@@ -4203,6 +4219,14 @@ UID:32059714-d592-49b8-bd74-eb242994f4ce
 URL:https://www.fxstreet.com/economic-calendar/event/0ba3bb41-ebb9-4a54-89f3-36346484dcfb
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270105T160000Z
+DTSTART:20270105T150000Z
+SUMMARY:🇺🇸👷💼-🟡-ISM Manufacturing Employment Index
+UID:32059714-d592-49b8-bd74-eb242994f4ce
+URL:https://www.fxstreet.com/economic-calendar/event/0ba3bb41-ebb9-4a54-89f3-36346484dcfb
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
 DTEND:20260514T133000Z
 DTSTART:20260514T123000Z
@@ -5369,8 +5393,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/c28721ec-1bde-4fa5-bba7-86a
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
-DTEND:20270106T160000Z
-DTSTART:20270106T150000Z
+DTEND:20270107T160000Z
+DTSTART:20270107T150000Z
 SUMMARY:🇺🇸🏭📈-🔴-ISM Services PMI
 UID:da06b4b7-a3cc-40c2-b641-3961b670cba0
 URL:https://www.fxstreet.com/economic-calendar/event/6c5853c1-a409-4722-bdea-17ad5d8a193f
@@ -6345,6 +6369,14 @@ BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20270104T160000Z
 DTSTART:20270104T150000Z
+SUMMARY:🇺🇸🏭📈-🔴-ISM Manufacturing PMI
+UID:11142892-63d4-4722-993a-052125f49c2a
+URL:https://www.fxstreet.com/economic-calendar/event/2e1d69f3-8273-4096-b01b-8d2034d4fade
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270105T160000Z
+DTSTART:20270105T150000Z
 SUMMARY:🇺🇸🏭📈-🔴-ISM Manufacturing PMI
 UID:11142892-63d4-4722-993a-052125f49c2a
 URL:https://www.fxstreet.com/economic-calendar/event/2e1d69f3-8273-4096-b01b-8d2034d4fade
@@ -9320,8 +9352,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/4212ccfd-7481-4bb7-a463-83e
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
-DTEND:20270106T160000Z
-DTSTART:20270106T150000Z
+DTEND:20270107T160000Z
+DTSTART:20270107T150000Z
 SUMMARY:🇺🇸🏭📈-🟡-ISM Services New Orders Index
 UID:e87e46de-8fb1-4569-ae7d-a7e5e6c77e12
 URL:https://www.fxstreet.com/economic-calendar/event/7769bd3f-7ca2-4d62-8666-078a89da5aeb
@@ -11701,8 +11733,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/c707d7d3-5893-48c2-bfa1-b81
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
-DTEND:20270106T160000Z
-DTSTART:20270106T150000Z
+DTEND:20270107T160000Z
+DTSTART:20270107T150000Z
 SUMMARY:🇺🇸💵🚀-🟡-ISM Services Prices Paid
 UID:8248d600-9194-465f-aa1f-3a66e7ff1751
 URL:https://www.fxstreet.com/economic-calendar/event/4212ccfd-7481-4bb7-a463-83ef68596f78
@@ -12021,8 +12053,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/9c689bbf-af2a-4f65-81a8-c5f
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
-DTEND:20270106T160000Z
-DTSTART:20270106T150000Z
+DTEND:20270107T160000Z
+DTSTART:20270107T150000Z
 SUMMARY:🇺🇸🏭📈-🟡-Factory Orders (MoM)
 UID:dfe26632-3fb7-44e4-b2cd-47afc27a9425
 URL:https://www.fxstreet.com/economic-calendar/event/583bbfd1-2cf5-4f17-823e-e5ce34f91f49
