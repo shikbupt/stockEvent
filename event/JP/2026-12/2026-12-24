@@ -1,14 +1,14 @@
 [
   {
     "speech": {
-      "score": null,
+      "score": 6.2,
       "isVotingMember": null,
-      "averageScore": 7.7
+      "averageScore": 7.5
     },
     "isScoreTrackable": true,
     "id": "f78e4046-819e-4add-9fd6-c2561aaaff16",
     "eventId": "f43e2f79-c8bf-4566-ae97-bf3ba0048afb",
-    "dateUtc": "2026-12-24T06:00:00Z",
+    "dateUtc": "2026-12-24T03:30:00Z",
     "periodDateUtc": null,
     "periodType": null,
     "actual": null,
@@ -24,11 +24,11 @@
     "potency": null,
     "volatility": "HIGH",
     "isAllDay": false,
-    "isTentative": true,
+    "isTentative": false,
     "isPreliminary": false,
     "isReport": false,
     "isSpeech": true,
-    "lastUpdated": 1797576492,
+    "lastUpdated": 1798084257,
     "previousIsPreliminary": false,
     "categoryId": "c94405b5-5f85-4397-ab11-002a481c4b92",
     "hasHistorical": true

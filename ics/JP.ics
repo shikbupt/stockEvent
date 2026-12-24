@@ -2118,6 +2118,14 @@ URL:https://www.fxstreet.com/economic-calendar/event/c3e65991-95b2-4f8e-8eae-123
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
+DTEND:20270324T005000Z
+DTSTART:20270323T235000Z
+SUMMARY:🇯🇵🏛️⚖️-🟡-BoJ Monetary Policy Meeting Minutes
+UID:69757ead-5310-4da8-88d5-e3970ec35835
+URL:https://www.fxstreet.com/economic-calendar/event/bc811898-14cb-432c-ab0b-31798e95cc74
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
 DTEND:20261105T005000Z
 DTSTART:20261104T235000Z
 SUMMARY:🇯🇵🏛️⚖️-🟡-BoJ Monetary Policy Meeting Minutes
@@ -2354,8 +2362,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/06941439-9d52-4c0d-8d16-d64
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
-DTEND:20261224T070000Z
-DTSTART:20261224T060000Z
+DTEND:20261224T043000Z
+DTSTART:20261224T033000Z
 SUMMARY:🇯🇵🏛️⚖️-🔴-BoJ Governor Ueda speech
 UID:f78e4046-819e-4add-9fd6-c2561aaaff16
 URL:https://www.fxstreet.com/economic-calendar/event/f43e2f79-c8bf-4566-ae97-bf3ba0048afb

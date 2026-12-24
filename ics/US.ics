@@ -5073,6 +5073,14 @@ URL:https://www.fxstreet.com/economic-calendar/event/7d4bfaef-42f7-4b25-afdb-871
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
+DTEND:20270323T131500Z
+DTSTART:20270323T121500Z
+SUMMARY:🇺🇸👷💼-🟡-ADP Employment Change 4-week average
+UID:c0d532d7-d46a-4486-a1ad-e0d2c3391539
+URL:https://www.fxstreet.com/economic-calendar/event/44cc0a73-7d9a-45aa-a947-2b71882bffc5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
 DTEND:20261117T141500Z
 DTSTART:20261117T131500Z
 SUMMARY:🇺🇸👷💼-🟡-ADP Employment Change 4-week average
