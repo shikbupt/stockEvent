@@ -1002,6 +1002,13 @@ UID:87e679a2-e08d-47fa-b73a-bda83a9ad02b
 URL:https://www.fxstreet.com/economic-calendar/event/44cc0a73-7d9a-45aa-a947-2b71882bffc5
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270326
+DESCRIPTION:Category: Holidays
+SUMMARY:🇺🇸📅🎈--Good Friday
+UID:fe609fae-b62d-46a2-9c35-f415b5c17911
+URL:https://www.fxstreet.com/economic-calendar/event/f19d5ac3-e139-4ce5-bbcd-2b65adc9faa8
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20270322T144500Z
 DTSTART:20270322T134500Z
@@ -9103,6 +9110,14 @@ UID:f672c05f-ea26-4d21-9a23-8a1977a06345
 URL:https://www.fxstreet.com/economic-calendar/event/ad33871b-d7b2-4dec-b301-eae4a1b43564
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270325T133000Z
+DTSTART:20270325T123000Z
+SUMMARY:🇺🇸👷💼-🟡-Initial Jobless Claims
+UID:b9cc91e4-4630-4fd8-ab83-a80e6deb47eb
+URL:https://www.fxstreet.com/economic-calendar/event/9c689bbf-af2a-4f65-81a8-c5f5e2b78d70
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks\n票委-5.8
 DTEND:20260707T120000Z
 DTSTART:20260707T110000Z
@@ -9653,6 +9668,14 @@ DTSTART:20270108T133000Z
 SUMMARY:🇺🇸👷💼-🔴-Average Hourly Earnings (MoM)
 UID:0652c2ec-abdd-4bf3-8a4e-09ee31fb3ccf
 URL:https://www.fxstreet.com/economic-calendar/event/b7abce59-89c3-42cc-8696-c4b6877cdee3
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Housing Market
+DTEND:20270325T150000Z
+DTSTART:20270325T140000Z
+SUMMARY:🇺🇸🏠🔑-🟡-New Home Sales Change (MoM)
+UID:348f530f-7f5f-46d2-bfaa-4565a4dd099f
+URL:https://www.fxstreet.com/economic-calendar/event/13b7ad0a-fea3-4dba-8939-ecd60f692afb
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks

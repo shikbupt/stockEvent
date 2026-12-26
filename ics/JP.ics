@@ -137,6 +137,14 @@ UID:37654521-46e4-42cb-8bb6-bf87eb6bc89d
 URL:https://www.fxstreet.com/economic-calendar/event/69611ede-bbf4-4c0b-899a-10272b525725
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270326T003000Z
+DTSTART:20270325T233000Z
+SUMMARY:🇯🇵💵🚀-🔴-Tokyo CPI ex Food\, Energy (YoY)
+UID:e9d70db7-7e8f-4639-bbfd-609fdc39ba40
+URL:https://www.fxstreet.com/economic-calendar/event/748763af-c275-488a-830b-e2698b6f6771
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261011
 DESCRIPTION:Category: Holidays
 SUMMARY:🇯🇵📅🎈--Health-Sports Day
@@ -652,6 +660,14 @@ DTSTART:20260819T235000Z
 SUMMARY:🇯🇵💸🌊-🟡-Imports (YoY)
 UID:3a0fe828-0112-41c8-9607-3411661a3b0f
 URL:https://www.fxstreet.com/economic-calendar/event/6061b3a4-e0fd-424d-b38f-9e20de47eaad
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270326T003000Z
+DTSTART:20270325T233000Z
+SUMMARY:🇯🇵💵🚀-🟡-Tokyo CPI ex Fresh Food (YoY)
+UID:507bbc00-d0fc-431d-aea1-f994d4f12c58
+URL:https://www.fxstreet.com/economic-calendar/event/a5214022-db91-4375-a325-492999dfe4d0
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
@@ -2871,6 +2887,14 @@ DTSTART:20260628T235000Z
 SUMMARY:🇯🇵🛍️💳-🟡-Large Retailer Sales
 UID:7a8a25af-95bf-4204-936f-6bdda0cb890b
 URL:https://www.fxstreet.com/economic-calendar/event/06941439-9d52-4c0d-8d16-d64c86f98c8c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270326T003000Z
+DTSTART:20270325T233000Z
+SUMMARY:🇯🇵💵🚀-🔴-Tokyo Consumer Price Index (YoY)
+UID:591e57e7-995f-4245-81db-8e1585db1c75
+URL:https://www.fxstreet.com/economic-calendar/event/34a70f0a-084b-41da-bbaf-a98d6def9ba7
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
