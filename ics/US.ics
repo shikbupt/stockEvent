@@ -1305,14 +1305,6 @@ UID:cad6bab8-4287-4bc8-9961-a73192dad595
 URL:https://www.fxstreet.com/economic-calendar/event/0136051b-8cff-4984-abde-f0b492f97401
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Category: Central Banks
-DTEND:20270106T200000Z
-DTSTART:20270106T190000Z
-SUMMARY:🇺🇸🏛️⚖️-🔴-FOMC Minutes
-UID:db5befcf-52ee-478b-9e1d-c77775a9eb34
-URL:https://www.fxstreet.com/economic-calendar/event/e10a1f69-915d-44b1-ad1d-0b8edf7853f3
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
 DTEND:20260414T133000Z
 DTSTART:20260414T123000Z
@@ -1386,8 +1378,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/c2d0d1f4-9ab5-4777-b866-358
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
-DTEND:20270113T143000Z
-DTSTART:20270113T133000Z
+DTEND:20270114T143000Z
+DTSTART:20270114T133000Z
 SUMMARY:🇺🇸💵🚀-🟡-Producer Price Index (MoM)
 UID:135822a9-bd43-403d-ac36-649bcb51e21b
 URL:https://www.fxstreet.com/economic-calendar/event/a4ee30f4-d722-45e1-90da-ac20acf9b6c3
@@ -3182,8 +3174,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/5e7b2193-f711-4658-926e-44f
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
-DTEND:20270113T143000Z
-DTSTART:20270113T133000Z
+DTEND:20270114T143000Z
+DTSTART:20270114T133000Z
 SUMMARY:🇺🇸💵🚀-🟡-Producer Price Index (YoY)
 UID:fd6f7695-63a9-4d3b-96e3-86386cdc70ce
 URL:https://www.fxstreet.com/economic-calendar/event/0bedb3be-170a-4cd6-a88e-18ba59647bd2
@@ -3534,8 +3526,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/a2a2843d-443a-480a-b83a-a8f
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
-DTEND:20270114T143000Z
-DTSTART:20270114T133000Z
+DTEND:20270113T143000Z
+DTSTART:20270113T133000Z
 SUMMARY:🇺🇸💵🚀-🔴-Consumer Price Index (MoM)
 UID:8b587f98-a24c-4fb3-9a02-2eac50afc7e2
 URL:https://www.fxstreet.com/economic-calendar/event/c28721ec-1bde-4fa5-bba7-86a3755288ca
@@ -4048,6 +4040,14 @@ DTSTART:20270217T133000Z
 SUMMARY:🇺🇸🛍️💳-🔴-Retail Sales Control Group
 UID:bc4d7b8c-ab6d-4bf0-9ae6-12e252b2ba86
 URL:https://www.fxstreet.com/economic-calendar/event/a2a2843d-443a-480a-b83a-a8f0dd0c3f04
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20270106T190000Z
+DTSTART:20270106T180000Z
+SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Daly speech
+UID:80d49a52-6a74-4a5a-a0c5-45c456f52274
+URL:https://www.fxstreet.com/economic-calendar/event/83887e19-1352-453f-96e9-7406bc598f40
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Housing Market
@@ -5464,8 +5464,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/4212ccfd-7481-4bb7-a463-83e
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
-DTEND:20270113T143000Z
-DTSTART:20270113T133000Z
+DTEND:20270114T143000Z
+DTSTART:20270114T133000Z
 SUMMARY:🇺🇸💵🚀-🟡-Producer Price Index ex Food & Energy (MoM)
 UID:e6799b19-9dc8-4760-b966-683d1b5c5b8d
 URL:https://www.fxstreet.com/economic-calendar/event/af5d396d-eff7-4023-add2-5a208861e63d
@@ -5616,8 +5616,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/5085ec6f-0c90-43d0-83f0-b93
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
-DTEND:20270113T143000Z
-DTSTART:20270113T133000Z
+DTEND:20270114T143000Z
+DTSTART:20270114T133000Z
 SUMMARY:🇺🇸💵🚀-🔴-Producer Price Index ex Food & Energy (YoY)
 UID:72d17361-91b6-424a-ac84-b02edfa0eaa5
 URL:https://www.fxstreet.com/economic-calendar/event/ae8bd4b2-1a5f-4b9f-9b9c-6df04d23faee
@@ -6670,8 +6670,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/4212ccfd-7481-4bb7-a463-83e
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
-DTEND:20270114T143000Z
-DTSTART:20270114T133000Z
+DTEND:20270113T143000Z
+DTSTART:20270113T133000Z
 SUMMARY:🇺🇸💵🚀-🔴-Consumer Price Index ex Food & Energy (MoM)
 UID:02c6975e-eef6-43d8-8b6a-c2f2ef1f3c4b
 URL:https://www.fxstreet.com/economic-calendar/event/4abee304-9984-47cf-80ab-dca1114165f5
@@ -9039,8 +9039,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/0136051b-8cff-4984-abde-f0b
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
-DTEND:20270114T143000Z
-DTSTART:20270114T133000Z
+DTEND:20270113T143000Z
+DTSTART:20270113T133000Z
 SUMMARY:🇺🇸💵🚀-🔴-Consumer Price Index (YoY)
 UID:f997a3c2-69c3-4785-b3cf-0fd2365f6cbf
 URL:https://www.fxstreet.com/economic-calendar/event/6f846eaa-9a12-43ab-930d-f059069c6646
@@ -11652,8 +11652,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/a384a045-94b1-4508-bd69-80a
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
-DTEND:20270114T143000Z
-DTSTART:20270114T133000Z
+DTEND:20270113T143000Z
+DTSTART:20270113T133000Z
 SUMMARY:🇺🇸💵🚀-🔴-Consumer Price Index ex Food & Energy (YoY)
 UID:d7916369-143f-4fc8-9ecd-a5a7cefb90c2
 URL:https://www.fxstreet.com/economic-calendar/event/9ae5cf07-55da-4f0f-b21d-f6f0835731d9
