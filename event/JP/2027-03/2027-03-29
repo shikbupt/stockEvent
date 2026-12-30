@@ -1,0 +1,31 @@
+[
+  {
+    "isScoreTrackable": null,
+    "id": "0f26afdb-65c5-4019-8b77-814445659d35",
+    "eventId": "b892c6ef-e1d0-4944-9ee1-e28f10a0a335",
+    "dateUtc": "2027-03-29T23:30:00Z",
+    "periodDateUtc": "2027-02-01T00:00:00Z",
+    "periodType": "MONTH",
+    "actual": null,
+    "revised": null,
+    "consensus": null,
+    "ratioDeviation": null,
+    "previous": null,
+    "isBetterThanExpected": null,
+    "name": "Unemployment Rate",
+    "countryCode": "JP",
+    "currencyCode": "JPY",
+    "unit": "%",
+    "potency": "ZERO",
+    "volatility": "MEDIUM",
+    "isAllDay": false,
+    "isTentative": false,
+    "isPreliminary": false,
+    "isReport": false,
+    "isSpeech": false,
+    "lastUpdated": 1791448772,
+    "previousIsPreliminary": false,
+    "categoryId": "91da97bd-d94a-4ce8-a02b-b96ee2944e4c",
+    "hasHistorical": true
+  }
+]

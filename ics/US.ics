@@ -2901,6 +2901,14 @@ UID:4d10faed-b688-434c-b171-825d3e98c251
 URL:https://www.fxstreet.com/economic-calendar/event/5d9ff5c8-1e0e-44b8-8d06-4ac39d217bf3
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20270106T143000Z
+DTSTART:20270106T133000Z
+SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Barkin speech
+UID:48002cb4-4d76-4408-a455-75c9a138e04d
+URL:https://www.fxstreet.com/economic-calendar/event/a384a045-94b1-4508-bd69-80a1f7931bf5
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
 DTEND:20270128T143000Z
 DTSTART:20270128T133000Z
@@ -8416,8 +8424,8 @@ URL:https://www.fxstreet.com/economic-calendar/event/5f64264e-5097-4359-b60f-fb9
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
-DTEND:20261229T160000Z
-DTSTART:20261229T150000Z
+DTEND:20270108T160000Z
+DTSTART:20270108T150000Z
 SUMMARY:🇺🇸🛍️💳-🟡-Consumer Confidence
 UID:c284b768-1462-4025-bb2d-9c2408acc0e4
 URL:https://www.fxstreet.com/economic-calendar/event/0391ac9e-1073-4a93-90fd-f9427303ab00
@@ -11313,6 +11321,14 @@ DTSTART:20260803T140000Z
 SUMMARY:🇺🇸👷💼-🟡-ISM Manufacturing Employment Index
 UID:05ae36f0-1f02-4729-a7cb-d8de2581db77
 URL:https://www.fxstreet.com/economic-calendar/event/0ba3bb41-ebb9-4a54-89f3-36346484dcfb
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Central Banks
+DTEND:20270113T170000Z
+DTSTART:20270113T160000Z
+SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Goolsbee speech
+UID:e952d6e5-283d-4094-8389-aa4dc539a07a
+URL:https://www.fxstreet.com/economic-calendar/event/7928c38a-9491-4165-be36-94322686a296
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks\n票委-6.2
