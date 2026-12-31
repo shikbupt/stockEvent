@@ -866,6 +866,14 @@ UID:9d9cbe3a-5dc8-4576-926d-29f3e5b823ae
 URL:https://www.fxstreet.com/economic-calendar/event/608ffc81-99e8-4b1c-b673-633100761034
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270330T150000Z
+DTSTART:20270330T140000Z
+SUMMARY:🇺🇸🛍️💳-🟡-Consumer Confidence
+UID:fed056af-307d-474c-bf1d-bad17b6c26c6
+URL:https://www.fxstreet.com/economic-calendar/event/0391ac9e-1073-4a93-90fd-f9427303ab00
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
 DTEND:20260930T131500Z
 DTSTART:20260930T121500Z
@@ -4232,6 +4240,14 @@ DTSTART:20260827T180000Z
 SUMMARY:🇺🇸🏛️⚖️-🟡-Fed's Collins speech
 UID:9c458015-1657-4eb1-9cfb-0f620112c6f9
 URL:https://www.fxstreet.com/economic-calendar/event/455f3138-6593-483d-abfc-582c4eb3705a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270330T140000Z
+DTSTART:20270330T130000Z
+SUMMARY:🇺🇸💵🚀-🟡-Housing Price Index (MoM)
+UID:d2bf4088-d141-472e-aed7-ad9169982aef
+URL:https://www.fxstreet.com/economic-calendar/event/24046b7e-055b-4c30-8c14-4cb0b064815c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity

@@ -432,6 +432,14 @@ UID:8e350f19-39dc-4240-8b6e-a5faf46602aa
 URL:https://www.fxstreet.com/economic-calendar/event/1870b718-adc1-4067-b324-740b8e3e64b8
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270331T005000Z
+DTSTART:20270330T235000Z
+SUMMARY:🇯🇵🛍️💳-🟡-Retail Trade (YoY)
+UID:5980bd59-5851-423a-8999-9c17266ceeb0
+URL:https://www.fxstreet.com/economic-calendar/event/fe4ccb8d-9b5f-4e5f-9ba2-431284ba8078
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
 DTEND:20270226T003000Z
 DTSTART:20270225T233000Z
@@ -1810,6 +1818,14 @@ URL:https://www.fxstreet.com/economic-calendar/event/8b3a0864-3ad8-4510-88a5-aca
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
+DTEND:20270331T005000Z
+DTSTART:20270330T235000Z
+SUMMARY:🇯🇵🛍️💳-🟡-Retail Trade s.a (MoM)
+UID:8bf39355-93fd-43ea-a9a7-2cc83ed9670e
+URL:https://www.fxstreet.com/economic-calendar/event/739f8d1c-2b56-423b-80dc-163e6836d3e9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
 DTEND:20260831T005000Z
 DTSTART:20260830T235000Z
 SUMMARY:🇯🇵🛍️💳-🟡-Large Retailer Sales
@@ -2385,14 +2401,6 @@ UID:f2dd832c-4a95-4777-9502-4f5a8cc032da
 URL:https://www.fxstreet.com/economic-calendar/event/06941439-9d52-4c0d-8d16-d64c86f98c8c
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Category: Central Banks
-DTEND:20261224T043000Z
-DTSTART:20261224T033000Z
-SUMMARY:🇯🇵🏛️⚖️-🔴-BoJ Governor Ueda speech
-UID:f78e4046-819e-4add-9fd6-c2561aaaff16
-URL:https://www.fxstreet.com/economic-calendar/event/f43e2f79-c8bf-4566-ae97-bf3ba0048afb
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
 DTEND:20260219T005000Z
 DTSTART:20260218T235000Z
@@ -2407,6 +2415,14 @@ DTSTART:20260820T233000Z
 SUMMARY:🇯🇵💵🚀-🟡-National CPI ex Fresh Food (YoY)
 UID:4153036b-2319-48d4-be27-f08523fb39db
 URL:https://www.fxstreet.com/economic-calendar/event/15d376d3-becc-444e-9752-c53ce44b7bc5
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Consumption
+DTEND:20270331T005000Z
+DTSTART:20270330T235000Z
+SUMMARY:🇯🇵🛍️💳-🟡-Large Retailer Sales
+UID:000616dc-ea4a-46f5-b064-6d6b468adb7f
+URL:https://www.fxstreet.com/economic-calendar/event/06941439-9d52-4c0d-8d16-d64c86f98c8c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Inflation
