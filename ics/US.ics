@@ -4147,6 +4147,14 @@ URL:https://www.fxstreet.com/economic-calendar/event/583bbfd1-2cf5-4f17-823e-e5c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
+DTEND:20270401T150000Z
+DTSTART:20270401T140000Z
+SUMMARY:🇺🇸🏭📈-🔴-ISM Manufacturing PMI
+UID:3e7e9dea-9776-44df-9071-ca2b837aeacb
+URL:https://www.fxstreet.com/economic-calendar/event/2e1d69f3-8273-4096-b01b-8d2034d4fade
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
 DTEND:20260528T133000Z
 DTSTART:20260528T123000Z
 SUMMARY:🇺🇸🏭📈-🟡-Gross Domestic Product Annualized
@@ -4663,6 +4671,14 @@ DTSTART:20261204T133000Z
 SUMMARY:🇺🇸👷💼-🟡-Unemployment Rate
 UID:d6c72528-7521-4397-8961-a382924bf061
 URL:https://www.fxstreet.com/economic-calendar/event/932c21fa-f664-40e1-a921-dbeb452f0081
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Inflation
+DTEND:20270401T150000Z
+DTSTART:20270401T140000Z
+SUMMARY:🇺🇸💵🚀-🟡-ISM Manufacturing Prices Paid
+UID:7869cb77-c67a-4f59-8c81-f765d781efda
+URL:https://www.fxstreet.com/economic-calendar/event/3b4f3bf2-fe18-4e5d-86af-8edc17d68680
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Economic Activity
@@ -6981,6 +6997,14 @@ UID:8fc8a8f4-12d4-4999-81b9-94d7546c65a1
 URL:https://www.fxstreet.com/economic-calendar/event/94b5a38c-5bf5-4f48-b286-1773b8dbeac5
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Economic Activity
+DTEND:20270401T150000Z
+DTSTART:20270401T140000Z
+SUMMARY:🇺🇸🏭📈-🟡-ISM Manufacturing New Orders Index
+UID:8bd418c5-79f7-4da9-a5e1-ca9362f9e26e
+URL:https://www.fxstreet.com/economic-calendar/event/79282c38-c914-4080-9f7f-a085c86ba308
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Labor Market
 DTEND:20260506T131500Z
 DTSTART:20260506T121500Z
@@ -8015,6 +8039,14 @@ DTSTART:20261029T123000Z
 SUMMARY:🇺🇸💵🚀-🟡-Personal Consumption Expenditures - Price Index (MoM)
 UID:e8b79a49-8f95-4e08-b60f-c5367e1138b9
 URL:https://www.fxstreet.com/economic-calendar/event/7da4ac8a-2918-4b66-a532-a6db0b6ce4fe
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270401T103000Z
+DTSTART:20270401T093000Z
+SUMMARY:🇺🇸👷💼-🟡-Challenger Job Cuts
+UID:fa7c7161-234c-4cef-89a5-c341eab871dc
+URL:https://www.fxstreet.com/economic-calendar/event/a25fb503-3399-4cb2-9c48-b335a966faf7
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261017
@@ -10692,6 +10724,14 @@ UID:474058f5-0d7d-43e7-8fe1-052b8d2c9407
 URL:https://www.fxstreet.com/economic-calendar/event/375f089e-b51b-4c95-9217-188bb36803f3
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270401T133000Z
+DTSTART:20270401T123000Z
+SUMMARY:🇺🇸👷💼-🟡-Initial Jobless Claims
+UID:d7b0757b-8654-41df-ab2d-525303831585
+URL:https://www.fxstreet.com/economic-calendar/event/9c689bbf-af2a-4f65-81a8-c5f5e2b78d70
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Category: Central Banks
 DTEND:20260916T190000Z
 DTSTART:20260916T180000Z
@@ -11601,6 +11641,14 @@ DTSTART:20270122T150000Z
 SUMMARY:🇺🇸💵🚀-🟡-UoM 5-year Consumer Inflation Expectation
 UID:e9d39565-8a2b-43ee-a912-b21ce21b9191
 URL:https://www.fxstreet.com/economic-calendar/event/375f089e-b51b-4c95-9217-188bb36803f3
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Category: Labor Market
+DTEND:20270401T150000Z
+DTSTART:20270401T140000Z
+SUMMARY:🇺🇸👷💼-🟡-ISM Manufacturing Employment Index
+UID:b7aff3b3-cac4-4c5a-935f-3bfc0f9202fc
+URL:https://www.fxstreet.com/economic-calendar/event/0ba3bb41-ebb9-4a54-89f3-36346484dcfb
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Category: Consumption
